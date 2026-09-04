@@ -1,1 +1,2 @@
 # Business--Analysis--Dashboard-
+I developed a comprehensive project in Power BI, creating an interactive dashboard and multiple visualizations to analyze sales and profit data. This process involved several stages, including data preprocessing, data cleaning, data transformation, and data visualization. The dashboard helps identify important trends and insights through charts, tables, KPIs, and interactive filters.
